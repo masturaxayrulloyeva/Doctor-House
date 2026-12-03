@@ -1,11 +1,267 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulsera — Ibn Sino an’anasi asosidagi tabiiy sog‘liq platformasi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{forest:'#123524',moss:'#2F6B4A',sage:'#DCE8DD',mint:'#8FD0A3',paper:'#F7FAF7',ink:'#0C0F0D',amber:'#B7791F'}}}}
+</script>
+<style>
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:#F7FAF7;color:#0C0F0D}
+.fd{font-family:'Fraunces',Georgia,serif}
+.pl{stroke-dasharray:1400;stroke-dashoffset:1400;animation:dr 3s ease-out forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.on{background:#123524;color:#fff}
+.opt.sel,.chip.sel{background:#2F6B4A;color:#fff;border-color:#2F6B4A}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #8FD0A3;outline-offset:2px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;background:#DCE8DD;margin-right:3px}
+.dot.f{background:#2F6B4A}
+@media (prefers-reduced-motion:reduce){.pl{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <h1>Hello World</h1>
+<header class="sticky top-0 z-30 bg-paper/90 backdrop-blur border-b border-sage">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="fd text-2xl font-bold text-forest">Pulsera</a>
+    <nav class="hidden md:flex gap-7 text-sm font-medium text-forest/80">
+      <a href="#muammo">Muammo</a><a href="#yechim">Yechim</a><a href="#demo">Demo</a><a href="#manba">Manbalar</a><a href="#reja">Rejalar</a>
+    </nav>
+    <a href="#demo" class="px-4 py-2 rounded-full bg-forest text-white text-sm font-medium hover:bg-moss transition">Demonik ko‘rish</a>
+  </div>
+</header>
+
+<section id="top" class="relative overflow-hidden bg-forest text-white">
+  <svg class="absolute inset-x-0 bottom-8 w-full h-36 opacity-40" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+    <path class="pl" fill="none" stroke="#8FD0A3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 80H300L330 80 350 30 380 130 405 55 425 80H700L730 80 750 40 780 120 805 65 825 80H1200"/>
+  </svg>
+  <div class="relative max-w-6xl mx-auto px-5 pt-20 pb-40 md:pt-28 md:pb-52">
+    <p class="inline-block text-sm text-mint border border-mint/40 rounded-full px-3 py-1 mb-6">2030-yilda Ibn Sino tavalludining 1050 yilligi nishonlanadi</p>
+    <h1 class="fd text-5xl md:text-7xl font-bold leading-[1.05] max-w-3xl">Ibn Sino hikmati. Bugungi kun qulayligi.</h1>
+    <p class="mt-6 text-lg md:text-xl text-white/80 max-w-xl leading-relaxed">Tabiatingizni (mizojingizni) aniqlang, manbasi ko‘rsatilgan damlamalarni toping va hududingizdagi tekshirilgan shifokorga yoziling.</p>
+    <div class="mt-9 flex flex-wrap gap-3">
+      <a href="#demo" class="px-7 py-3.5 rounded-full bg-mint text-forest font-bold hover:bg-white transition">Demonik ko‘rish</a>
+      <a href="#manba" class="px-7 py-3.5 rounded-full border border-white/40 hover:bg-white/10 transition">Ma’lumotlar qayerdan olingan</a>
+    </div>
+  </div>
+</section>
+
+<section id="muammo" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="fd text-3xl md:text-5xl font-bold text-forest max-w-2xl">Odamlar tabiiy yo‘lni istaydi, lekin ishonchli yo‘l topa olmaydi</h2>
+  <div class="grid md:grid-cols-2 gap-6 mt-10">
+    <article class="bg-white border border-sage rounded-3xl p-8">
+      <h3 class="fd text-2xl font-bold">Kimyoviy dorilardan charchash</h3>
+      <p class="mt-3 text-ink/70 leading-relaxed">Ko‘pchilik «Tib qonunlari» an’anasiga tayanib sog‘lom yashashni xohlaydi, ammo bu bilim tarqoq va tushunish qiyin. Internetda manbasiz maslahatlar ko‘p.</p>
+    </article>
+    <article class="bg-white border border-sage rounded-3xl p-8">
+      <h3 class="fd text-2xl font-bold">Ishonchli shifokorni topish qiyin</h3>
+      <p class="mt-3 text-ink/70 leading-relaxed">Bemor o‘z viloyatida, kerakli yo‘nalish bo‘yicha tajribali mutaxassisni tanishlar orqali qidiradi. Tekshirilgan yagona baza yo‘q.</p>
+    </article>
+  </div>
+</section>
+
+<section id="yechim" class="bg-sage/60 py-20">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="fd text-3xl md:text-5xl font-bold text-forest max-w-2xl">Bitta ilova, ikki yo‘nalish</h2>
+    <div class="grid md:grid-cols-2 gap-6 mt-10">
+      <article class="bg-forest text-white rounded-3xl p-8">
+        <p class="text-mint font-bold">Pulsera Natural</p>
+        <h3 class="fd text-2xl font-bold mt-2">Mizoj va damlama</h3>
+        <ul class="mt-4 space-y-2 text-white/80"><li>• To‘rt sifat (issiq, sovuq, nam, quruq) bo‘yicha mizoj testi</li><li>• Har bir o‘simlikda daraja va manba havolasi</li><li>• Ehtiyot choralari har doim ko‘rinib turadi</li></ul>
+      </article>
+      <article class="bg-white rounded-3xl p-8 border border-sage">
+        <p class="text-moss font-bold">Pulsera Doctor</p>
+        <h3 class="fd text-2xl font-bold mt-2 text-forest">Tekshirilgan shifokorlar</h3>
+        <ul class="mt-4 space-y-2 text-ink/70"><li>• Viloyat va yo‘nalish bo‘yicha qidiruv</li><li>• Diplom, litsenziya va tajriba tekshiruvi</li><li>• Qabulga onlayn yozilish</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="demo" class="max-w-6xl mx-auto px-5 py-20">
+  <h2 class="fd text-3xl md:text-5xl font-bold text-forest">Interaktiv demo</h2>
+  <div class="mt-8 inline-flex p-1 rounded-full bg-sage" role="tablist">
+    <button id="tab-natural" role="tab" class="on px-5 py-2 rounded-full text-sm font-bold" onclick="tab('natural')">Pulsera Natural</button>
+    <button id="tab-doctor" role="tab" class="px-5 py-2 rounded-full text-sm font-bold text-forest" onclick="tab('doctor')">Pulsera Doctor</button>
+  </div>
+
+  <div id="p-natural" class="mt-6">
+    <div class="rounded-2xl bg-amber/10 border border-amber/40 p-4 text-sm text-ink/80">Muhim: bu o‘quv demosi. Tavsiyalar shifokor ko‘rigini almashtirmaydi. Homilador, emizikli ayollar, bolalar va surunkali kasalligi borlar damlamadan oldin shifokor bilan maslahatlashsin.</div>
+    <div class="grid lg:grid-cols-2 gap-6 mt-6">
+      <div class="bg-white border border-sage rounded-3xl p-7">
+        <h3 class="fd text-2xl font-bold text-forest">1. Mizojingizni aniqlang</h3>
+        <p class="text-sm text-ink/60 mt-1">6 ta savol. Natija ikki o‘q bo‘yicha: issiq–sovuq va quruq–nam.</p>
+        <div id="quiz" class="mt-5"></div>
+        <div id="qres" class="mt-5 hidden rounded-2xl bg-sage p-5"></div>
+      </div>
+      <div class="bg-white border border-sage rounded-3xl p-7">
+        <h3 class="fd text-2xl font-bold text-forest">2. Damlama tuzing</h3>
+        <p class="text-sm text-ink/60 mt-1">Uyingizdagi o‘simliklarni tanlang. Har birining darajasi manbadan olingan.</p>
+        <div id="chips" class="mt-4 flex flex-wrap gap-2"></div>
+        <div id="tea" class="mt-5 rounded-2xl border border-dashed border-moss/50 p-5 text-sm text-ink/60">Hali o‘simlik tanlanmadi.</div>
+      </div>
+    </div>
+    <div class="bg-white border border-sage rounded-3xl p-7 mt-6">
+      <h3 class="fd text-2xl font-bold text-forest">Sirkangabin (oksimel)</h3>
+      <p class="mt-2 text-ink/70 text-sm max-w-3xl leading-relaxed">An’anaviy Fors tibbiyotida sirka, asal va suvdan tayyorlanadigan ichimlik. Manbaga ko‘ra, issiq mizojli kishilar uchun yoki issiq fasl va iqlimda oddiy sirkangabin tayyorlanadi. Ichishdan oldin shifokoringizga ayting, ayniqsa oshqozon kasalligi bo‘lsa.</p>
+    </div>
+  </div>
+
+  <div id="p-doctor" class="mt-6 hidden">
+    <div class="bg-white border border-sage rounded-3xl p-7">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <label class="text-sm font-bold text-forest">Viloyat
+          <select id="fr" class="mt-1 w-full rounded-xl border border-sage bg-paper px-4 py-3 font-normal" onchange="docs()"><option value="">Barchasi</option><option>Toshkent</option><option>Samarqand</option><option>Buxoro</option><option>Farg‘ona</option><option>Xorazm</option></select></label>
+        <label class="text-sm font-bold text-forest">Yo‘nalish
+          <select id="fs" class="mt-1 w-full rounded-xl border border-sage bg-paper px-4 py-3 font-normal" onchange="docs()"><option value="">Barchasi</option><option>Oshqozon-ichak</option><option>Yurak-qon tomir</option><option>Nevrologiya</option><option>Teri kasalliklari</option><option>Endokrinologiya</option></select></label>
+      </div>
+      <p id="dc" class="mt-5 text-sm text-ink/60"></p>
+      <div id="dl" class="mt-3 grid md:grid-cols-2 gap-4"></div>
+      <div class="mt-6 rounded-2xl bg-sage p-5 text-sm text-ink/80"><b class="text-forest">Tekshiruv bosqichlari:</b> diplom va litsenziya hujjatlari, ish joyidan tasdiq, tajriba yillari, so‘ng bemorlar sharhi. Faqat shu bosqichlardan o‘tgan shifokorga «Tekshirilgan» belgisi beriladi.</div>
+      <p class="mt-3 text-xs text-ink/50">Shifokorlar ro‘yxati namuna uchun uydirma ma’lumot.</p>
+    </div>
+  </div>
+</section>
+
+<section id="manba" class="bg-sage/60 py-20">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="fd text-3xl md:text-5xl font-bold text-forest max-w-2xl">Ma’lumotlar qayerdan olingan</h2>
+    <p class="mt-4 text-ink/70 max-w-2xl">Pulsera hech narsani manbasiz aytmaydi. Quyidagilar demoda ishlatilgan manbalar. Darajalar manbalarda turlicha bo‘lishi mumkin, shuning uchun har bir yozuvda manba ko‘rsatiladi.</p>
+    <ul class="mt-8 grid md:grid-cols-2 gap-4 text-sm">
+      <li class="bg-white rounded-2xl p-5"><b>Mizoj nazariyasi:</b> to‘rt sifat, to‘rt xilt va to‘qqiz mizoj turi. <a class="text-moss underline" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5279969" target="_blank" rel="noopener">PMC maqolasi</a></li>
+      <li class="bg-white rounded-2xl p-5"><b>Zanjabil:</b> daraja va ehtiyot choralari. <a class="text-moss underline" href="https://traditional.sbmu.ac.ir/uploads/251/2025/May/01/Ginger.pdf" target="_blank" rel="noopener">SBMU an’anaviy farmatsevtika</a></li>
+      <li class="bg-white rounded-2xl p-5"><b>Yalpiz:</b> daraja va ehtiyot choralari. <a class="text-moss underline" href="https://traditional.sbmu.ac.ir/uploads/251/2025/May/01/Peppermint.pdf" target="_blank" rel="noopener">SBMU an’anaviy farmatsevtika</a></li>
+      <li class="bg-white rounded-2xl p-5"><b>Kashnich:</b> «Tib qonunlari» ikkinchi kitobidagi oddiy dorilar. <a class="text-moss underline" href="https://brieflands.com/articles/jjnpp-18330" target="_blank" rel="noopener">Brieflands maqolasi</a></li>
+      <li class="bg-white rounded-2xl p-5"><b>Sirkangabin:</b> sirka, asal va suvdan tayyorlanishi. <a class="text-moss underline" href="https://opus.bibliothek.uni-augsburg.de/opus4/files/130101/130101.pdf" target="_blank" rel="noopener">Augsburg universiteti</a></li>
+      <li class="bg-white rounded-2xl p-5"><b>Asar haqida:</b> «Tib qonunlari», 1025-yil. <a class="text-moss underline" href="https://en.wikipedia.org/wiki/The_Canon_of_Medicine" target="_blank" rel="noopener">Wikipedia</a></li>
+    </ul>
+    <p class="mt-6 text-sm text-ink/60 max-w-2xl">Keyingi bosqichda barcha oddiy dorilar «Tib qonunlari» matni va mutaxassis tabiblar bilan solishtirib kiritiladi.</p>
+  </div>
+</section>
+
+<section id="reja" class="bg-forest text-white py-20">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="fd text-3xl md:text-5xl font-bold">Kelajak rejalari</h2>
+    <div class="grid md:grid-cols-4 gap-4 mt-10">
+      <div class="rounded-2xl bg-white/10 p-5"><p class="text-mint font-bold">1-bosqich</p><p class="mt-2 text-sm text-white/80">Demo, mizoj testi va dastlabki 100 ta shifokor profili.</p></div>
+      <div class="rounded-2xl bg-white/10 p-5"><p class="text-mint font-bold">2-bosqich</p><p class="mt-2 text-sm text-white/80">Telegram bot, mobil ilova va tabiblar bilan manbalarni tasdiqlash.</p></div>
+      <div class="rounded-2xl bg-white/10 p-5"><p class="text-mint font-bold">3-bosqich</p><p class="mt-2 text-sm text-white/80">Onlayn konsultatsiya va barcha viloyatlarga kengayish.</p></div>
+      <div class="rounded-2xl bg-white/10 p-5"><p class="text-mint font-bold">4-bosqich</p><p class="mt-2 text-sm text-white/80">Dorivor o‘simliklar do‘koni va Markaziy Osiyo bozori.</p></div>
+    </div>
+    <h3 class="fd text-2xl md:text-3xl font-bold mt-14">Daromad modeli</h3>
+    <div class="grid md:grid-cols-3 gap-4 mt-6">
+      <div class="rounded-2xl bg-paper text-ink p-6"><p class="font-bold text-forest">Shifokor obunasi</p><p class="mt-2 text-sm text-ink/70">Tekshirilgan profil va onlayn yozuv tizimi uchun oylik to‘lov.</p></div>
+      <div class="rounded-2xl bg-paper text-ink p-6"><p class="font-bold text-forest">Premium obuna</p><p class="mt-2 text-sm text-ink/70">Shaxsiy mizoj rejasi, kengaytirilgan retseptlar va eslatmalar.</p></div>
+      <div class="rounded-2xl bg-paper text-ink p-6"><p class="font-bold text-forest">Hamkorlik</p><p class="mt-2 text-sm text-ink/70">Dorixona, o‘simlik yetkazuvchilar va klinikalardan buyurtma komissiyasi.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="py-10 text-center text-sm text-ink/60"><p class="fd text-xl font-bold text-forest">Pulsera</p><p class="mt-1">© 2026 Pulsera. Demo versiya. Tibbiy maslahat emas.</p></footer>
+
+<script>
+function tab(n){
+  const N=n==='natural';
+  document.getElementById('p-natural').classList.toggle('hidden',!N);
+  document.getElementById('p-doctor').classList.toggle('hidden',N);
+  document.getElementById('tab-natural').className='px-5 py-2 rounded-full text-sm font-bold '+(N?'on':'text-forest');
+  document.getElementById('tab-doctor').className='px-5 py-2 rounded-full text-sm font-bold '+(!N?'on':'text-forest');
+  if(!N)docs();
+}
+/* ----- Mizoj testi: T o‘qi (+issiq/-sovuq), M o‘qi (+quruq/-nam) ----- */
+const Q=[
+ ["Qaysi ob-havoda o‘zingizni yaxshi his qilasiz?",["Salqin, sovuq",["T",1]],["Iliq, issiq",["T",-1]]],
+ ["Qo‘l-oyoqlaringiz odatda qanday?",["Doim issiq",["T",1]],["Tez muzlaydi",["T",-1]]],
+ ["Qaysi ichimlikni afzal ko‘rasiz?",["Sovuq suv, ayron",["T",1]],["Issiq choy",["T",-1]]],
+ ["Terining holati qanday?",["Quruq, tez qotadi",["M",1]],["Yumshoq, nam",["M",-1]]],
+ ["Og‘iz va tomog‘ingiz tez qurib qoladimi?",["Ha, tez quriydi",["M",1]],["Yo‘q, odatda nam",["M",-1]]],
+ ["Tana tuzilishingiz?",["Ozg‘in, quruq",["M",1]],["To‘laroq, yumshoq",["M",-1]]]
+];
+let qi=0,sc={T:0,M:0},mizoj=null;
+function quiz(){
+  const b=document.getElementById('quiz');
+  if(qi>=Q.length){return result();}
+  const q=Q[qi];
+  b.innerHTML=`<p class="text-xs text-ink/50">Savol ${qi+1} / ${Q.length}</p><p class="font-bold mt-1">${q[0]}</p>
+  <div class="mt-3 grid gap-2">${[1,2].map(i=>`<button class="opt text-left px-4 py-3 rounded-xl border border-sage hover:border-moss" onclick="ans('${q[i][1][0]}',${q[i][1][1]})">${q[i][0]}</button>`).join('')}</div>`;
+}
+function ans(a,v){sc[a]+=v;qi++;quiz();}
+function result(){
+  document.getElementById('quiz').innerHTML='';
+  const hot=sc.T>0,dry=sc.M>0;
+  mizoj={hot,dry};
+  const name=(hot?'issiq':'sovuq')+' va '+(dry?'quruq':'nam');
+  const xilt=hot&&dry?'safro (sariq o‘t)':hot?'qon (dam)':dry?'savdo (qora o‘t)':'balg‘am';
+  const adv=hot?'Sizga sovuq sifatli o‘simliklar muvozanat beradi, masalan kashnich urug‘i.':'Sizga issiq sifatli o‘simliklar muvozanat beradi, masalan zanjabil yoki yalpiz.';
+  const r=document.getElementById('qres');r.classList.remove('hidden');
+  r.innerHTML=`<p class="fd text-xl font-bold text-forest">Mizojingiz: ${name}</p>
+  <p class="text-sm mt-1 text-ink/70">An’anaviy nazariyada bu ${xilt} xilti bilan bog‘lanadi.</p>
+  <p class="text-sm mt-2 text-ink/70">${adv}</p>
+  <p class="text-xs mt-3 text-ink/50">Bu soddalashtirilgan demo test. Aniq mizojni tabib belgilaydi.</p>
+  <button class="mt-3 text-sm font-bold text-moss underline" onclick="resetQ()">Testni qayta topshirish</button>`;
+  tea();
+}
+function resetQ(){qi=0;sc={T:0,M:0};mizoj=null;document.getElementById('qres').classList.add('hidden');quiz();tea();}
+
+/* ----- O‘simliklar bazasi (har biri manbali) ----- */
+const H={
+ zanjabil:{n:"Zanjabil",t:"Issiq",tt:3,m:"Quruq",mm:1,note:"Yangisi: issiq 3-darajada, quruq 1-darajada.",warn:"Quruq kukunidan 6 g dan ortig‘ini och qoringa ichmang. O‘t toshi va qon ketish kasalligida ehtiyot bo‘ling. Homiladorlikda ko‘p ishlatmang.",src:"https://traditional.sbmu.ac.ir/uploads/251/2025/May/01/Ginger.pdf",warm:1},
+ yalpiz:{n:"Yalpiz",t:"Issiq",tt:2,m:"Quruq",mm:2,note:"2-darajada issiq va quruq, ozgina qo‘shimcha namlik bilan.",warn:"O‘t toshi borlarda o‘t haydovchi ta’siri sabab og‘riq chaqirishi mumkin.",src:"https://traditional.sbmu.ac.ir/uploads/251/2025/May/01/Peppermint.pdf",warm:1},
+ kashnich:{n:"Kashnich urug‘i",t:"Sovuq",tt:2,m:"Quruq",mm:2,note:"Sovuq: 1-daraja oxiridan 2-darajagacha. Quruq: 2-darajada.",warn:"Sovutuvchi ta’siri kuchli, ko‘p miqdorda ichmang.",src:"https://brieflands.com/articles/jjnpp-18330",warm:0}
+};
+const sel=new Set();
+function dots(n){return [1,2,3,4].map(i=>`<span class="dot ${i<=n?'f':''}"></span>`).join('');}
+function chips(){
+  document.getElementById('chips').innerHTML=Object.keys(H).map(k=>`<button class="chip px-4 py-2 rounded-full border border-sage text-sm ${sel.has(k)?'sel':''}" aria-pressed="${sel.has(k)}" onclick="tg('${k}')">${H[k].n}</button>`).join('');
+}
+function tg(k){sel.has(k)?sel.delete(k):sel.add(k);chips();tea();}
+function tea(){
+  const b=document.getElementById('tea'),a=[...sel];
+  if(!a.length){b.className='mt-5 rounded-2xl border border-dashed border-moss/50 p-5 text-sm text-ink/60';b.textContent='Hali o‘simlik tanlanmadi.';return;}
+  b.className='mt-5 rounded-2xl bg-sage p-5 text-sm';
+  const net=a.reduce((s,k)=>s+(H[k].warm?H[k].tt:-H[k].tt),0);
+  const kind=net>0?'isituvchi':net<0?'sovutuvchi':'muvozanatli';
+  let fit='';
+  if(mizoj){
+    const ok=(mizoj.hot&&net<=0)||(!mizoj.hot&&net>=0);
+    fit=ok?`<p class="mt-3 font-bold text-moss">Mizojingiz bilan mos tushadi.</p>`:`<p class="mt-3 font-bold text-amber">Bu damlama mizojingizdagi sifatni kuchaytirishi mumkin. Boshqa tarkibni sinab ko‘ring.</p>`;
+  } else fit='<p class="mt-3 text-ink/60">Mosligini bilish uchun avval mizoj testini topshiring.</p>';
+  b.innerHTML=`<p class="fd text-lg font-bold text-forest">Damlama xususiyati: ${kind}</p>
+  <ul class="mt-3 space-y-3">${a.map(k=>{const h=H[k];return `<li class="bg-white rounded-xl p-3"><b>${h.n}</b>
+    <div class="mt-1 text-xs text-ink/70">${h.t} ${dots(h.tt)} &nbsp; ${h.m} ${dots(h.mm)}</div>
+    <p class="text-xs mt-1 text-ink/70">${h.note}</p>
+    <p class="text-xs mt-1 text-amber">Ehtiyot: ${h.warn}</p>
+    <a class="text-xs text-moss underline" href="${h.src}" target="_blank" rel="noopener">Manba</a></li>`}).join('')}</ul>${fit}
+  <p class="mt-3 text-xs text-ink/50">Tayyorlash: demo uchun umumiy tartib, quruq o‘simlikni issiq suvda damlang. Aniq miqdorni tabib belgilaydi.</p>`;
+}
+
+/* ----- Shifokorlar (namuna) ----- */
+const D=[
+ ["Dr. Dilnoza Karimova","Oshqozon-ichak","Toshkent",14,"Shifo Med klinikasi"],
+ ["Dr. Aziz Rahimov","Yurak-qon tomir","Samarqand",20,"Registon klinikasi"],
+ ["Dr. Malika Yusupova","Nevrologiya","Buxoro",11,"Sog‘lom Buxoro markazi"],
+ ["Dr. Sardor Ismoilov","Teri kasalliklari","Farg‘ona",9,"Dermatolog markazi"],
+ ["Dr. Nodira Abdullayeva","Endokrinologiya","Toshkent",17,"Endo Plus klinikasi"],
+ ["Dr. Jasur Tursunov","Oshqozon-ichak","Xorazm",13,"Xiva tibbiyot markazi"],
+ ["Dr. Gulnora Saidova","Yurak-qon tomir","Toshkent",22,"Kardio Markaz"],
+ ["Dr. Bobur Nazarov","Nevrologiya","Samarqand",8,"Neyro Samarqand"]
+];
+function docs(){
+  const r=document.getElementById('fr').value,s=document.getElementById('fs').value;
+  const l=D.filter(d=>(!r||d[2]===r)&&(!s||d[1]===s));
+  document.getElementById('dc').textContent=l.length+' ta shifokor topildi';
+  document.getElementById('dl').innerHTML=l.length?l.map(d=>`<article class="rounded-2xl border border-sage p-5 flex gap-4">
+   <div class="w-14 h-14 rounded-full bg-forest text-mint grid place-items-center fd text-xl font-bold shrink-0">${d[0].split(' ')[1][0]}</div>
+   <div><h4 class="font-bold text-forest">${d[0]} <span class="text-xs font-medium text-moss ml-1">✔ Tekshirilgan</span></h4>
+   <p class="text-sm text-ink/70">${d[1]}, ${d[3]} yillik tajriba</p><p class="text-sm text-ink/60">${d[4]}, ${d[2]}</p>
+   <button class="mt-3 px-4 py-1.5 rounded-full bg-forest text-white text-sm hover:bg-moss" onclick="this.textContent='So‘rov yuborildi'">Qabulga yozilish</button></div></article>`).join(''):'<p class="text-sm text-ink/60">Bu filtr bo‘yicha shifokor topilmadi. Boshqa viloyat yoki yo‘nalishni tanlang.</p>';
+}
+quiz();chips();docs();
+</script>
 </body>
 </html>
