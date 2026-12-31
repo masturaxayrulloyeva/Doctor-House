@@ -1,0 +1,121 @@
+import type { CareScenario, SourceNote } from '@/types/natural'
+
+export const careScenarios: CareScenario[] = [
+  {
+    id: 'fatigue-sleep',
+    title: 'Yengil charchoq va uyqu buzilishi',
+    subtitle: 'Ish zo‘riqishi, ekran va kechki bezovtalikdan keyingi holat',
+    selfCareSafe: [
+      'Uxlashdan 1 soat oldin ekranlarni cheklash, xonani shamollatish va har kuni bir vaqtda yotish.',
+      'Allergiya va qarshi ko‘rsatma bo‘lmasa, kechqurun bir piyola iliq moychechak damlamasi ichib tinchlanish.',
+      'Kofeinli ichimliklarni (qahva, achchiq choy) soat 15:00 dan keyin kamaytirish.',
+    ],
+    seeDoctorNow: [
+      'Uyqusizlik va kuchli charchoq 2 haftadan ortiq davom etsa.',
+      'Tonggi kuchli bosh og‘rig‘i, yurak tez urishi, nafas to‘xtab qolishi yoki sababsiz vazn o‘zgarishi kuzatilsa.',
+      'Ruhiy tushkunlik yoki xavotir ish va oilaviy hayotga jiddiy xalaqit bersa.',
+    ],
+    recommendedSpecialty: 'Nevrologiya',
+    relatedHerbIds: ['moychechak'],
+  },
+  {
+    id: 'digestion-bloating',
+    title: 'Ovqatdan keyingi og‘irlik va dam bo‘lish',
+    subtitle: 'Noto‘g‘ri ovqatlanish tartibi yoki og‘ir taomdan keyingi noqulaylik',
+    selfCareSafe: [
+      'Ovqatni shoshilmasdan, kichik porsiyalarda yeyish va kechki ovqatdan keyin 15–20 daqiqa sokin sayr qilish.',
+      'Jig‘ildon qaynashi (reflyuks) va o‘t toshi bo‘lmasa, yengil yalpiz yoki moychechak damlamasini sinab ko‘rish.',
+      'Gazli ichimliklar, juda yog‘li va kechki og‘ir taomlarni vaqtincha kamaytirish.',
+    ],
+    seeDoctorNow: [
+      'Ko‘krak qafasida bosuvchi og‘riq yoki o‘ng qovurg‘a ostida keskin sanchiq og‘riq (zudlik bilan 103).',
+      'Qorin og‘rig‘i 2–3 kundan ortiq davom etsa, tana harorati ko‘tarilsa yoki qayt qilish to‘xtamasa.',
+      'Yutishda qiyinchilik, qora rangli najas, qon aralashmasi yoki sababsiz vazn yo‘qotish.',
+    ],
+    recommendedSpecialty: 'Oshqozon-ichak',
+    relatedHerbIds: ['yalpiz', 'moychechak'],
+  },
+  {
+    id: 'seasonal-weakness',
+    title: 'Mavsumiy holsizlik va profilaktika',
+    subtitle: 'Ob-havo almashinuvi davrida umumiy bardamlikni saqlash',
+    selfCareSafe: [
+      'Kunlik suv ichish me’yori, yetarli uyqu (7–8 soat) va yangi sabzavot-mevalarga e’tibor berish.',
+      'Buyrak toshi va oshqozon yarasi bo‘lmasa, termosda mo‘tadil haroratda damlangan na’matak ichimligini me’yorda ichish.',
+      'Yiliga kamida bir marta profilaktik qon tahlili va umumiy shifokor ko‘rigidan o‘tish.',
+    ],
+    seeDoctorNow: [
+      '38.5 °C dan yuqori isitma 2–3 kundan ortiq davom etsa yoki tushmasa.',
+      'Nafas qisishi, ko‘krak og‘rig‘i, kuchli bosh aylanishi yoki hushdan ketish holatlari.',
+      'Doimiy holsizlik bilan birga rangparlik, soch to‘kilishi yoki bo‘g‘imlarda shish paydo bo‘lsa.',
+    ],
+    recommendedSpecialty: 'Umumiy terapiya',
+    relatedHerbIds: ['namatak'],
+  },
+]
+
+export const generalSourceNotes: SourceNote[] = [
+  {
+    title: 'Mizoj nazariyasi va an’anaviy tibbiyot sharhi (PMC5279969)',
+    detail: 'To‘rt sifat (issiq–sovuq, quruq–nam) va an’anaviy mizoj tushunchalarining ilmiy adabiyotdagi tahlili.',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5279969/',
+    organization: 'PubMed Central',
+    language: 'en',
+    type: 'clinical_review',
+    verificationStatus: 'peer_reviewed',
+  },
+  {
+    title: 'JSST tanlangan dorivor o‘simliklar monografiyalari (1–2-jild)',
+    detail: 'Moychechak (Matricaria recutita) va yalpiz (Mentha piperita) bo‘yicha xalqaro xavfsizlik va sifat standartlari.',
+    url: 'https://iris.who.int/handle/10665/42052',
+    organization: 'Jahon sog‘liqni saqlash tashkiloti (WHO)',
+    language: 'en',
+    type: 'monograph',
+    verificationStatus: 'official_authority',
+  },
+  {
+    title: 'NIH / NCCIH: Dorivor o‘simliklar xavfsizligi (Moychechak va Yalpiz)',
+    detail: 'Klinik dalillar darajasi, nojo‘ya ta’sirlar va retseptli dorilar bilan o‘zaro ta’sir eslatmalari.',
+    url: 'https://www.nccih.nih.gov/health/chamomile',
+    organization: 'AQSh Milliy Sog‘liqni saqlash institutlari (NIH)',
+    language: 'en',
+    type: 'clinical_guidance',
+    verificationStatus: 'official_authority',
+  },
+  {
+    title: 'Na’matak (Rosa canina) bo‘yicha klinik va fitokimyoviy sharh (PMC5485961)',
+    detail: 'Antioksidantlar, C vitamini, bo‘g‘im salomatligi va ehtiyot choralari haqida ochiq ilmiy maqola.',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5485961/',
+    organization: 'PubMed Central',
+    language: 'en',
+    type: 'clinical_review',
+    verificationStatus: 'peer_reviewed',
+  },
+  {
+    title: 'Vidal klinik dori va dorivor o‘simliklar ma’lumotnomasi',
+    detail: 'Mintaqaviy farmakopeya doirasida dorivor o‘simlik xomashyosi, qarshi ko‘rsatmalar va me’yorlar.',
+    url: 'https://www.vidal.ru/',
+    organization: 'Vidal Spravochnik',
+    language: 'ru',
+    type: 'monograph',
+    verificationStatus: 'reference_portal',
+  },
+  {
+    title: 'O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi (SSV) rasmiy portali',
+    detail: 'Rasmiy tibbiy yo‘riqnomalar va 1003 qisqa ishonch telefoni (shoshilinch yordam — 103).',
+    url: 'https://gov.uz/ssv',
+    organization: 'O‘zbekiston SSV',
+    language: 'uz',
+    type: 'official_guidance',
+    verificationStatus: 'official_authority',
+  },
+  {
+    title: 'Abu Ali ibn Sino — «Al-Qonun fit-tibb» (1025-yil) tarixiy ma’lumotnomasi',
+    detail: 'Mizoj va oddiy dorivor o‘simliklar tasnifining tarixiy-ma’rifiy manbasi (zamonaviy tibbiy tashxis emas).',
+    url: 'https://en.wikipedia.org/wiki/The_Canon_of_Medicine',
+    organization: 'Tarixiy-ma’rifiy ensiklopedik ma’lumot',
+    language: 'en',
+    type: 'traditional_text',
+    verificationStatus: 'historical_traditional',
+  },
+]

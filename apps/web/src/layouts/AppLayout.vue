@@ -5,9 +5,9 @@ import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <div class="flex min-h-screen flex-col bg-paper font-sans text-ink">
+  <div class="flex min-h-screen flex-col overflow-x-clip bg-paper font-sans text-ink">
     <AppHeader />
-    <main class="flex-1">
+    <main class="min-w-0 flex-1">
       <RouterView />
     </main>
     <AppFooter />

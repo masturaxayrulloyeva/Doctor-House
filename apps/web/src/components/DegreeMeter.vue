@@ -9,8 +9,8 @@ defineProps<{
     <span
       v-for="mark in 4"
       :key="mark"
-      class="mr-[3px] inline-block h-[9px] w-[9px] rounded-full"
-      :class="mark <= degree ? 'bg-moss' : 'bg-sage'"
+      class="mr-[3px] inline-block h-[8px] w-[8px] rounded-full"
+      :class="mark <= degree ? 'bg-primary' : 'bg-sage/60'"
     />
   </span>
 </template>
